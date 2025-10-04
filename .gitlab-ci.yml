@@ -1,0 +1,39 @@
+image: python:3.6.12-buster
+
+cache:
+  key:
+    files:
+      - poetry.lock
+  paths:
+    - .cache/pip
+    - .venv
+
+before_script:
+  - python -V
+  - pip install poetry
+  - poetry --version
+  - poetry config virtualenvs.in-project true
+  - poetry install -vv
+
+stages:
+  - test
+  - deploy
+
+test:
+  stage: test
+  script:
+    - apt-get update -y
+    - apt-get -y install curl gnupg ca-certificates
+    - curl -sL https://deb.nodesource.com/setup_14.x | bash -
+    - apt-get install -y nodejs
+    - make test
+
+pages:
+  stage: deploy
+  script:
+    - make build
+  artifacts:
+    paths:
+      - public
+  only:
+    - main

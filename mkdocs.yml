@@ -1,0 +1,71 @@
+site_name: Guideline for Open edX Course Teams
+site_url: https://github.com/naiwaaa/edx-course-teams-doc
+repo_name: GitLab
+repo_url: https://github.com/naiwaaa/edx-course-teams-doc
+site_dir: public
+strict: true
+
+theme:
+  name: material
+  logo: img/favicon.ico
+  favicon: img/favicon.ico
+  features:
+    - navigation.tabs
+    - navigation.expand
+
+extra:
+  generator: False
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+      clickable_checkbox: true
+  - pymdownx.arithmatex:
+      generic: true
+  - toc:
+      permalink: True
+
+plugins:
+  - search
+  - git-revision-date-localized
+  - encryptcontent:
+      global_password: ""
+      disable_cookie_protection: True
+      remember_password: True
+      title_prefix: ""
+      placeholder: "Provide the password and press ENTER"
+      encryption_info_message: |
+        Contact your administrator for access to this page.<br><br>
+        Please go to the
+        <a href="https://github.com/naiwaaa/edx-course-teams-doc">homepage</a>
+        and enter the password, so you can access other pages without entering
+        it again.<br>
+        Your session will be expired after 1 day, please save the
+        password for access later.
+
+nav:
+  - Home: index.md
+  - Documentation:
+      - Getting Started: getting-started.md
+      - Checklists: checklists.md
+      - Preparing Course-related Information:
+          - Preparing Course Information: preparing-course-info/course-info.md
+          - Preparing Course-Run Information: preparing-course-info/course-run-info.md
+      - Creating a New Course:
+          - Creating a Free Course: creating-new-course/creating-free-course.md
+          - Creating a Paid Course: creating-new-course/creating-paid-course.md
+      - Setting Up a Course:
+          - Setting Course Information: setting-up-course/setting-course-info.md
+          - Setting Course-Run Information: setting-up-course/setting-course-run-info.md
+      - Developing Your Course:
+          - Overview: developing-course/overview.md
+          - Jupyter Notebook: developing-course/jupyter-notebook.md
+          - Adding Problems:
+              - External Grader: developing-course/adding-problems/external-grader.md
+      - What's next?: whats-next.md
+  - Changelog: changelog.md

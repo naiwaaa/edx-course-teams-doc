@@ -1,0 +1,31 @@
+{
+  "default": true,
+  "MD003": {
+    "style": "atx"
+  },
+  "MD007": {
+    "indent": 4
+  },
+  "MD013": {
+    "heading_line_length": 100
+  },
+  "MD024": {
+    "siblings_only": true
+  },
+  "MD033": {
+    "allowed_elements": [
+      "table",
+      "thead",
+      "tbody",
+      "tr",
+      "th",
+      "td",
+      "a",
+      "strong",
+      "br"
+    ]
+  },
+  "MD041": false,
+  "MD046": false,
+  "whitespace": false
+}

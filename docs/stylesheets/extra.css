@@ -1,0 +1,31 @@
+#mkdocs-decrypt-button,
+#mkdocs-content-password {
+  font-family: inherit;
+  font-size: 100%;
+  line-height: 1.15;
+  margin: 0;
+  overflow: visible;
+}
+
+#mkdocs-decrypt-button {
+  -webkit-appearance: button;
+  text-transform: none;
+  color: white;
+  padding: 0px 16px;
+  height: 32px;
+  font-weight: bold;
+  border: 1px solid rgb(64, 81, 181);
+  border-radius: 2px;
+  background-color: rgb(64, 81, 181);
+}
+
+#mkdocs-decrypt-button:hover {
+  background-color: rgb(48, 63, 161);
+}
+
+#mkdocs-content-password {
+  width: 300px;
+  height: 32px;
+  border: 1px solid #ccc;
+  padding: 8px 4px;
+}
